@@ -31,3 +31,10 @@ Binaries for Windows, Linux, macOS (arm64 and amd64), FreeBSD, NetBSD and OpenBS
 ## Usage
 
 For command-line options, use the `--help` switch.
+
+## Project layout
+
+- `main.go`: CLI entrypoint that executes the app.
+- `cli.go`: command and flag definitions via `urfave/cli`.
+- `api.go`: payload building, option mapping, and download logic for starter zip generation.
+- `Makefile`: helper targets for local build, run, clean, and cross-platform artifacts.
